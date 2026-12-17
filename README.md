@@ -18,46 +18,24 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <a href="https://www.python.org/" target="_blank">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
-      </a>
-      <br/><b>Python</b>
-    </td>
-    <td align="center" width="120">
-      <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="65" height="65" />
-      </a>
-      <br/><b>C#</b>
-    </td>
-    <td align="center" width="120">
-      <a href="https://www.mysql.com/" target="_blank">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="SQL" width="65" height="65" />
-      </a>
-      <br/><b>SQL</b>
-    </td>
-    <td align="center" width="120">
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
-      </a>
-      <br/><b>JavaScript</b>
-    </td>
-    <td align="center" width="120">
-      <a href="https://isocpp.org/" target="_blank">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="65" height="65" />
-      </a>
-      <br/><b>C++</b>
-    </td>
-    <td align="center" width="120">
-      <a href="https://github.com/MicrosoftArtem" target="_blank">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-      </a>
-      <br/><b>GitHub</b>
-    </td>
-  </tr>
-</table>
+<a href="https://www.python.org/" target="_blank">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+</a>
+<a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
+</a>
+<a href="https://www.mysql.com/" target="_blank">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+</a>
+<a href="https://isocpp.org/" target="_blank">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+</a>
+<a href="https://github.com/MicrosoftArtem" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 </div>
 
